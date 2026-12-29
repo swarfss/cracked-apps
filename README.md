@@ -1,9 +1,14 @@
-# links for the cracked apps
-if you want to make cheats and stuff, the code is open source so go make your cheats
-i also have a directory of cheats i made myself to use them use tampermonkey how to do this is in the cheat file
+#CRACKED APPS REPO
+some games and apps i cracked
+## CRACKED GAMES
 
 RAGDOLLHIT CRACK
 https://swarfss.github.io/cracked-apps/ragdoll%20hit%20crack/index.html
 
 geometry dash crack (this one loads longer and sorry for the weird box on the right it corrupted)
 https://swarfss.github.io/cracked-apps/geometry%20dash%20crack/index.html
+
+## how to use the cheats
+1. Install the **Tampermonkey** browser extension.
+2. Open the script file you want from the `/cheats` folder.
+3. Follow the setup instructions included inside the cheat file.
