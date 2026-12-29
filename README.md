@@ -1,2 +1,3 @@
-# cracked-apps
-Some games or apps i have cracked to use and stuff
+# links for the cracked apps
+RAGDOLLHIT CRACK
+
