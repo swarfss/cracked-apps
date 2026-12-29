@@ -1,4 +1,4 @@
-#CRACKED APPS REPO
+# CRACKED APPS REPO
 some games and apps i cracked
 ## CRACKED GAMES
 
