@@ -14,12 +14,3 @@ https://swarfss.github.io/cracked-apps/games/geometry%20dash%20crack/index.html
 2. Open the script file you want from the `/cheats` folder.
 3. Follow the setup instructions included inside the cheat file.
 
-
-
-
-
-```mermaid
-graph LR
-  Coffee --> Code --> Bugs --> Coffee
-```
-
